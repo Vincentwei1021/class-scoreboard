@@ -179,7 +179,7 @@ export default function GroupCard({
           ) : (
             <button
               onClick={() => setShowCustom(true)}
-              className="w-full py-2 text-sm text-gray-500 hover:text-gray-700 hover:bg-gray-50 rounded-xl transition-colors font-medium cursor-pointer"
+              className="w-full py-3 min-h-[44px] text-sm text-gray-500 hover:text-gray-700 hover:bg-gray-50 rounded-xl transition-colors font-medium cursor-pointer"
             >
               自定义分数...
             </button>

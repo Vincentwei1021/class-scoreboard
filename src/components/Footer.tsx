@@ -6,10 +6,10 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-gray-400">
         <span>&copy; 2026 ToolboxLite</span>
         <div className="flex gap-4">
-          <Link href="/privacy" className="hover:text-gray-600 transition-colors">
+          <Link href="/privacy" className="hover:text-gray-600 transition-colors py-3 min-h-[44px] inline-flex items-center">
             隐私政策
           </Link>
-          <Link href="/terms" className="hover:text-gray-600 transition-colors">
+          <Link href="/terms" className="hover:text-gray-600 transition-colors py-3 min-h-[44px] inline-flex items-center">
             服务条款
           </Link>
         </div>
