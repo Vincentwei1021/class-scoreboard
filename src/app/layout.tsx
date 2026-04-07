@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Noto_Sans_SC } from "next/font/google";
-import Script from "next/script";
 import "./globals.css";
 
 const notoSansSC = Noto_Sans_SC({
@@ -68,12 +67,6 @@ export default function RootLayout({
   return (
     <html lang="zh-CN" className={`${notoSansSC.variable} h-full antialiased`}>
       <head>
-        <Script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5881105388002876"
-          crossOrigin="anonymous"
-          strategy="lazyOnload"
-        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
